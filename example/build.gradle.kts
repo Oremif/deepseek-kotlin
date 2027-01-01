@@ -1,6 +1,6 @@
 plugins {
     kotlin("jvm") version "2.4.20"
-    id("com.ncorti.ktfmt.gradle") version "0.27.0"
+    id("com.ncorti.ktfmt.gradle") version "0.29.0"
 }
 
 group = "org.oremif.deepseek"
